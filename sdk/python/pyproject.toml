@@ -27,7 +27,7 @@ harbor = ["harbor>=0.26; python_version >= '3.12'"]
 e2b-server = ["e2b>=2.5", "starlette>=0.40", "uvicorn>=0.30", "python-multipart>=0.0.9"]
 
 [dependency-groups]
-dev = ["ruff==0.17.5", "mypy==2.4.1", "pytest>=8", "types-protobuf"]
+dev = ["ruff==0.17.6", "mypy==2.4.1", "pytest>=8", "types-protobuf"]
 integrations = [
   "mini-swe-agent>=2.0",
   "autogen-core>=0.7",
